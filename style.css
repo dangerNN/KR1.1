@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #e3f2fd;
+    padding: 30px;
+}
+
+textarea {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #00796b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #004d40;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    border: 1px solid #333;
+}
+
+td, th {
+    border: 1px solid #333;
+    padding: 8px 12px;
+}
